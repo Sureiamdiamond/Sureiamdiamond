@@ -14,7 +14,7 @@ I build Flutter apps that feel smooth and are easy to maintain. I'm on the mobil
 
 - 🏦 **Tobank** — features across a full digital-banking app: online account opening with KYC, cards, loans, transfers and gift cards.
 - 🧩 **Tobank SDUI** — with the Flutter team, I implemented a Server-Driven UI version of the app on the **Stac** framework. Screens and flows come from JSON on the server, so UI changes reach every user without a store release. My part: custom Stac widget and action parsers for banking components.
-- 📦 **Open source** — I publish Flutter packages on pub.dev.
+- 📦 **Open source** — I publish Flutter packages on pub.dev: **[Amountly](https://pub.dev/packages/amountly)** and **[RTL Radar](https://pub.dev/packages/rtl_radar)**.
 - 🎯 I care about polished UI, Clean Architecture and solid state management (BLoC, GetX).
 
 ## ⭐ Featured projects
@@ -22,6 +22,7 @@ I build Flutter apps that feel smooth and are easy to maintain. I'm on the mobil
 | Project | What it is | Stack |
 |---|---|---|
 | **[Amountly](https://github.com/Sureiamdiamond/amountly)** · [pub.dev](https://pub.dev/packages/amountly) | Money input for Flutter that spells the amount in words as you type (English/Persian), so an extra zero is caught before it becomes a wrong payment. 23 currencies, exact integer math. | Flutter · Dart |
+| **[RTL Radar](https://github.com/Sureiamdiamond/rtl_radar)** · [pub.dev](https://pub.dev/packages/rtl_radar) · [demo](https://sureiamdiamond.github.io/rtl_radar/) | Debug overlay that finds right-to-left layout and bidi text bugs on your live screen, with the exact `file:line` and a copyable fix. 8 built-in rules, LTR/RTL flip button. | Flutter · Dart |
 | **[Benchy Slicer](https://github.com/Sureiamdiamond/benchySlicer)** · [live](https://parsabanitaba.ir/slicer/) | 3D-printing slicer that runs entirely in the browser: STL/3MF/OBJ → G-code with supports, layer preview, cut tool and price estimate. No server. | JavaScript · Three.js |
 | **[Classyar](https://cafebazaar.ir/app/com.classyar.app)** | Classroom management app for teachers on Cafebazaar and Myket (280+ installs): attendance, grades, report cards, PDF/Excel export. | Flutter · GetX · BLoC · Firebase |
 | **[Weather App](https://github.com/Sureiamdiamond/weather_app)** | Weather app with a redesigned UI, compass, Jalali date converter and a Gemini chat page, built on a Clean Architecture + BLoC base. | Flutter · BLoC · get_it |
