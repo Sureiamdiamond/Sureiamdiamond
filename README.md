@@ -5,7 +5,7 @@
   <a href="https://parsabanitaba.ir"><img src="https://img.shields.io/badge/Portfolio-parsabanitaba.ir-0B4FD8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/parsabanitaba/"><img src="https://img.shields.io/badge/LinkedIn-parsabanitaba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:banitabaparsa@gmail.com"><img src="https://img.shields.io/badge/Email-banitabaparsa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://pub.dev/packages/amountly"><img src="https://img.shields.io/badge/pub.dev-amountly-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev"></a>
+  <a href="https://pub.dev/publishers/parsabanitaba.ir/packages"><img src="https://img.shields.io/badge/pub.dev-parsabanitaba.ir-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev packages"></a>
 </p>
 
 ---
@@ -22,7 +22,7 @@ I build Flutter apps that feel smooth and are easy to maintain. I'm on the mobil
 | Project | What it is | Stack |
 |---|---|---|
 | **[Amountly](https://github.com/Sureiamdiamond/amountly)** · [pub.dev](https://pub.dev/packages/amountly) | Money input for Flutter that spells the amount in words as you type (English/Persian), so an extra zero is caught before it becomes a wrong payment. 23 currencies, exact integer math. | Flutter · Dart |
-| **[RTL Radar](https://github.com/Sureiamdiamond/rtl_radar)** · [pub.dev](https://pub.dev/packages/rtl_radar) · [demo](https://sureiamdiamond.github.io/rtl_radar/) | Debug overlay that finds right-to-left layout and bidi text bugs on your live screen, with the exact `file:line` and a copyable fix. 8 built-in rules, LTR/RTL flip button. | Flutter · Dart |
+| **[RTL Radar](https://github.com/Sureiamdiamond/rtl_radar)** · [pub.dev](https://pub.dev/packages/rtl_radar) · [demo](https://sureiamdiamond.github.io/rtl_radar/) | Finds right-to-left layout and bidi text bugs on the live screen of a Flutter app, with the exact `file:line`, and fixes most of them with one command (`dart run rtl_radar:fix`). 10 built-in rules, a baseline and reports for CI. | Flutter · Dart |
 | **[Benchy Slicer](https://github.com/Sureiamdiamond/benchySlicer)** · [live](https://parsabanitaba.ir/slicer/) | 3D-printing slicer that runs entirely in the browser: STL/3MF/OBJ → G-code with supports, layer preview, cut tool and price estimate. No server. | JavaScript · Three.js |
 | **[Classyar](https://cafebazaar.ir/app/com.classyar.app)** | Classroom management app for teachers on Cafebazaar and Myket (280+ installs): attendance, grades, report cards, PDF/Excel export. | Flutter · GetX · BLoC · Firebase |
 | **[Weather App](https://github.com/Sureiamdiamond/weather_app)** | Weather app with a redesigned UI, compass, Jalali date converter and a Gemini chat page, built on a Clean Architecture + BLoC base. | Flutter · BLoC · get_it |
